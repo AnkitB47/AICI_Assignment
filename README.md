@@ -40,9 +40,8 @@ A modular end-to-end Hybrid RAG system that answers questions by jointly reasoni
 # Clone the repository
 cd AICI_Assignment
 
-# Copy environment file and add your API key
-cp .env.example .env
-# Edit .env and set OPENAI_API_KEY
+
+# Make a new .env file and set OPENAI_API_KEY, JWT_SECRET, and any other required variables such as FAKE_LLM=false for production and true for testing.
 
 # Place your PDF in data/pdfs/
 # The PDF should be named "Permitted Development Rights" or similar
