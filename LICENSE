@@ -1,0 +1,29 @@
+EVALUATION-ONLY LICENSE (ALL RIGHTS RESERVED)
+
+Copyright © 2026 Ankit Bhardwaj. All rights reserved.
+
+Permission is granted to the recipient organization and its reviewers (“You”) to
+use, copy, and run this repository solely for the purpose of evaluating the
+author’s submission as part of the AICI Conversational Q&A System challenge or
+related interview/assessment process (“Evaluation Purpose”).
+
+Restrictions:
+1) No Commercial Use. You may not use this repository or any portion of it for any commercial purpose, product, service, or internal production system.
+2) No Redistribution. You may not share, publish, sublicense, or redistribute this repository or derivatives, in whole or in part, to any third party.
+3) No Derivative Works. You may not modify, adapt, translate, or create derivative works of this repository, except as strictly necessary to build and run it for the Evaluation Purpose (e.g., changing environment variables, ports, or local configuration). Any such changes must not be reused outside Evaluation.
+4) No Model Training / Data Use. You may not use this repository (including its source code, prompts, documentation, or outputs) to train, fine-tune, evaluate, or otherwise improve machine learning or AI models, nor to build datasets, nor to generate training data.
+5) No Publication. You may not publicly disclose the source code or substantial portions of it, including in blogs, talks, demos, or repositories.
+
+Duration:
+This permission is granted for 90 days from the date you first receive access to the repository, unless extended in writing by the author. After this period, you must stop using the repository and delete any copies in your possession, except as required by law or internal compliance retention policies.
+
+No Warranty:
+THIS SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Contact:
+For licensing beyond Evaluation Purpose, contact the author.
