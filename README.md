@@ -1,4 +1,4 @@
-# AICI Challenge: Conversational Q&A Hybrid RAG System
+# RAG: Conversational Q&A Hybrid RAG System
 
 A modular end-to-end Hybrid RAG system that answers questions by jointly reasoning over:
 - **Persistent textual knowledge** from the "Permitted Development Rights" PDF
@@ -266,4 +266,5 @@ AICI_Assignment/
 This repository is provided **solely for evaluation purposes** as part of an assessment. Use, copying, and execution are permitted only to review the submission.
 **Redistribution, commercial use, derivative reuse, and AI/ML training on this code or outputs are prohibited.**
 See `LICENSE` for full terms.
+
 
